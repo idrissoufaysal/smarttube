@@ -11,7 +11,7 @@ export function getEmbeddings() {
 
   return new OpenAIEmbeddings({
     apiKey,
-    modelName: "nvidia/llama-nemotron-embed-vl-1b-v2:free",
+    modelName: "nvidia/nemotron-3.5-embed-1b:free",
     encodingFormat: "float",
     configuration: {
       baseURL: "https://openrouter.ai/api/v1",
