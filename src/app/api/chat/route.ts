@@ -113,7 +113,7 @@ Instructions impératives pour tes réponses :
     });
 
     const result = streamText({
-      model: openrouter.chat('google/gemini-2.5-flash'),
+      model: openrouter.chat('google/gemini-2.5-flash-lite'),
       system: systemPrompt,
       messages: await convertToModelMessages(messages),
       async onFinish({ text }) {
